@@ -12,7 +12,7 @@
 
 # Automate AI Upwork proposal generation with Apify, Google Gemini & Sheets
 
-This n8n template from [Intuz](https://www.intuz.com) provides a complete and automated solution for finding relevant Upwork jobs and generating highly-personalized, knowledge-base-driven proposals using AI.
+This n8n template from Intuz provides a complete and automated solution for finding relevant Upwork jobs and generating highly-personalized, knowledge-base-driven proposals using AI.
 
 This workflow acts as an autonomous agent, handling everything from job discovery to drafting the final proposal text, ready for you to review and submit.
 
